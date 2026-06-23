@@ -24,29 +24,13 @@ The pre-training of BERTomelo encompasses **386.48 billion tokens**. The custom 
 
 ---
 
-## 🚀 Quickstart (Inference)
+## 🚀 Inference Quickstart
 
-Details regarding the inference usage can be found on the related HuggingFace page of BERTomelo.
+Details regarding inference usage and overall metrics, can be found on the respective Hugging Face model cards:
 
-## 📊 Evaluation Benchmarks
-
-The following table summarizes the performance of BERTomelo compared to other prominent models for Brazilian Portuguese across Semantic Textual Similarity (STS), Recognizing Textual Entailment (RTE), and Named Entity Recognition (NER).
-
-| Model | STS MSE ↓ | STS Pearson ↑ | RTE F1 ↑ | RTE Acc ↑ | NER F1 ↑ | NER Recall ↑ | NER Prec ↑ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| mBERT | 0.597 | 0.801 | 84.45% | 84.52% | 88.50% | 90.45% | 86.63% |
-| BERTimbau Base | 0.580 | 0.836 | 89.20% | 89.20% | 90.48% | 91.64% | 89.35% |
-| BERTuguês | 0.583 | 0.823 | 86.27% | 86.40% | 89.56% | 90.59% | 88.55% |
-| ModernBERT (English) | 0.514 | 0.790 | 81.09% | 81.17% | 75.76% | 78.03% | 73.61% |
-| ModBERTBr | 0.509 | 0.812 | 85.28% | 85.42% | 90.08% | 92.40% | 87.88% |
-| **BERTomelo Base** | 0.425 | 0.833 | 87.65% | 87.70% | **91.37%** | **92.29%** | **90.46%** |
-|  |  |  |  |  |  |  |  |
-| BERTimbau Large | 0.500 | **0.852** | **90.04%** | **90.04%** | 90.54% | 92.24% | 88.90% |
-| Albertina 900M | 0.570 | 0.853 | 89.09% | 89.09% | 87.28% | 91.43% | 83.49% |
-| **BERTomelo Large** | **0.401** | 0.849 | 89.21% | 89.26% | **91.05%** | **92.75%** | **89.42%** |
-
----
-
+* [BERTomelo Base](https://huggingface.co/unb-labia/BERTomelo-ModernBERT-Base-v1)
+* [BERTomelo Large](https://huggingface.co/unb-labia/BERTomelo-ModernBERT-Large-v1)
+  
 ## 🛠️ Repository & Training Pipeline
 
 This repository contains the complete, reproducible pipeline used to process the Portuguese corpora, train the Unigram tokenizer, and execute the distributed training runs.
@@ -110,12 +94,6 @@ Changing the task you wish to evaluate.
 
 ---
 
-## ⚠️ Limitations
-
-* **Long-Context Evaluation:** The evaluation process currently lacks the availability of standardized long-context benchmarks specifically designed for the Portuguese language.
-* **Sequence Packing:** The current open-source release does not yet incorporate the sequence packing mechanism, which may affect optimal token throughput in specific highly-variable sequence training scenarios.
-* **Bias:** As with all models trained on large-scale web data, BERTomelo may reflect cultural or linguistic biases present in the ClassiCC PT and Common Crawl datasets.
-
 ## 🤝 Acknowledgments
 
 This project was developed at the **Laboratory of Artificial Intelligence (UnB-LABIA)** at the **University of Brasília (UnB)**.
@@ -138,3 +116,6 @@ If you use BERTomelo in your research, please cite our repository and upcoming p
   howpublished = {\url{[https://github.com/unb-labia/BERTomelo](https://github.com/unb-labia/BERTomelo)}} -->
 }
 ```
+
+As with all models trained on large-scale web data, BERTomelo may reflect cultural or linguistic biases present in the ClassiCC PT and Common Crawl datasets.
+
